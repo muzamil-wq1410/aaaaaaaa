@@ -1,7 +1,8 @@
 {
-  "name": "Copy of ArticlyAI - Smart SEO Publishing",
-  "description": "An AI-powered publishing platform that automates SEO content creation and management across categories like Entertainment, Social Media, and more.",
+  "name": "ArticlyAI - Smart SEO Publishing",
+  "description": "An elite AI-powered publishing platform that automates high-end SEO content creation with an integrated AI Studio.",
   "requestFramePermissions": [
-    "camera"
+    "camera",
+    "microphone"
   ]
 }
