@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ArticlyAI - Smart SEO Publishing",
+  "description": "An AI-powered publishing platform that automates SEO content creation and management across categories like Entertainment, Social Media, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
